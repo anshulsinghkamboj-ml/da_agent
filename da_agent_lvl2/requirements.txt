@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-core
+langchain-community
+
+pandas
+numpy
+matplotlib
+seaborn
+
+openai
+requests
+
+python-dotenv
